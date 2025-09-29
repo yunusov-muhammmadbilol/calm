@@ -1,0 +1,218 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+     /* border: 3px solid red;  */
+}
+.navbar{
+    display: flex;
+    width: 1140px;
+    margin: 0 auto;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+}
+.logo{
+    width: 80px;
+}
+.navbar-links{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+.navbar-link{
+    color: #353732;
+    text-decoration: none;
+}
+
+
+
+
+
+.header{
+    width: 1140px;
+    margin: 0 auto;
+    margin-top: 80px;
+}
+
+.header img{
+    width: 117px;
+}
+.header h2{
+    font-size: 36px;
+    line-height: 40px;
+    font-weight: 400;
+}
+
+.yangiliklar{
+    width: 800px;
+    margin: 0 auto;
+    margin-top: 158px;
+}
+.asosiy-yangiliklar {
+    display: flex;
+    justify-content: space-between;
+}
+.asosiy-card{
+    width: 376px;
+}
+.asosiy-card h5{
+    font-size: 12px;
+    text-transform: uppercase;
+    font-family: sans-serif;
+    letter-spacing: 3px;
+    margin: 17px 0 13px 20px;
+
+}
+.asosiy-card h3{
+    font-size: 12px;
+    color: #45525B;
+    margin-left: 20px;
+}
+.asosiy-card h6{
+    font-size: 12px;
+    color: #45525B;
+    margin: 10px 0 29px 20px;
+}
+
+
+
+
+
+.Ikkinchi-yangiliklar{
+    display: flex;
+    justify-content: space-between;
+}
+
+.ruchka h5{
+    font-size: 12px;
+    text-transform: uppercase;
+    font-family: sans-serif;
+    letter-spacing: 3px;
+    margin:17px 0  13px 20px;
+}
+
+.ruchka h3{
+    font-size: 12px;
+    color: #45525B ;
+    margin-left: 20px;
+}
+.ruchka h6{
+    font-size: 12px;
+    color: #45525B;
+    margin: 10px 0 29px 20px;
+}
+
+
+
+
+
+.uchunchi-yangiliklar{
+    display: flex;
+    width: 800px;
+    margin: 0 auto;
+    justify-content: space-between;
+    align-items: center;
+    margin-top :90px; 
+}
+
+.text{ 
+    margin:0 auto ;
+    justify-content: space-between;
+}
+.text-link {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.text-link img{
+    width: 200px;
+   
+}
+.text-link h1{ 
+    font-size: 12px;
+    line-height: 24px;
+    color: #45525B;   
+}
+.text-link h4{
+    display: flex;
+    font-size: 16px;
+    line-height: 22px;
+    font-family: Arial;
+    color: #45525B;
+    width: 400;
+}
+
+.text-link h6{
+    font-size: 11px;
+    line-height: 16px;
+    color: #45525B;
+    letter-spacing: 0%;
+    
+}
+.texts{
+    margin:0 auto ;
+    width: 800px;
+    margin-top: 80px;
+
+}
+.link h3{
+    font-size: 18px;
+    line-height: 24px;
+    width: 400;
+    color: #45525B;
+    font-weight: normal;
+}
+.link h4{
+    font-size:18px ;
+    line-height: 22px;
+    width: 400;
+    color: #45525B;
+    margin-top: 8px;
+    font-weight: normal;
+}
+.link h6{
+    font-size:13px ;
+    line-height: 16px;
+    width: 400;
+    color: #45525B;
+    margin-top: 8px;
+    font-family:sans-serif;
+    font-weight:normal;
+
+}
+.links h3{
+    font-size: 18px;
+    line-height: 24px;
+    width: 400;
+    color: #45525B;
+    margin-top: 45px;
+    font-weight: normal;
+}
+.links h4{
+    font-size: 18px;
+    line-height: 22px;
+    width: 400;
+    color: #45525B;
+    margin-top: 8px;
+    font-weight: normal;
+}
+.links h6{
+    font-size: 13px;
+    line-height: 16px;
+    width: 400;
+    color: #45525B;
+    margin-top: 8px;
+    font-family: sans-serif;
+    font-weight: normal;
+
+}
+
+
+
+
+
+
+
